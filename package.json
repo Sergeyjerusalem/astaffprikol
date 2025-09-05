@@ -1,0 +1,45 @@
+{
+  "name": "letsdofuckingframework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:dev": "cross-env ENV=dev playwright test",
+    "test:stage": "cross-env ENV=stage playwright test",
+    "test:aqa": "cross-env ENV=aqa playwright test",
+    "test:ui": "playwright test --ui",
+    "test:ui:dev": "cross-env ENV=dev playwright test --ui",
+    "test:ui:stage": "cross-env ENV=stage playwright test --ui",
+    "test:ui:aqa": "cross-env ENV=aqa playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:debug:dev": "cross-env ENV=dev playwright test --debug",
+    "test:debug:stage": "cross-env ENV=stage playwright test --debug",
+    "test:debug:aqa": "cross-env ENV=aqa playwright test --debug",
+    "test:headed": "playwright test --headed",
+    "test:headed:dev": "cross-env ENV=dev playwright test --headed",
+    "test:headed:stage": "cross-env ENV=stage playwright test --headed",
+    "test:headed:aqa": "cross-env ENV=aqa playwright test --headed",
+    "test:report": "playwright test && npx playwright show-report",
+    "test:report:dev": "cross-env ENV=dev playwright test && npx playwright show-report",
+    "test:report:stage": "cross-env ENV=stage playwright test && npx playwright show-report",
+    "test:report:aqa": "cross-env ENV=aqa playwright test && npx playwright show-report",
+    "show-report": "playwright show-report",
+    "codegen:dev": "cross-env ENV=dev playwright codegen https://astaffing-dev.andersenlab.dev",
+    "codegen:stage": "cross-env ENV=stage playwright codegen https://astaffing-stage.andersenlab.dev",
+    "codegen:aqa": "cross-env ENV=aqa playwright codegen https://astaffing-aqa.andersenlab.dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.0",
+    "cross-env": "^10.0.0",
+    "dotenv": "^17.2.1"
+  }
+}
